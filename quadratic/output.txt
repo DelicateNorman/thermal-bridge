@@ -1,0 +1,5 @@
+ratio at most 2376764509277/526300000000
+strictly less than 113/25
+corner checks 259200 minimum integer determinant slack 12666141786170672
+259200 strict matrix tests in physical coordinates passed
+46 bad records rejected

@@ -1,12 +1,16 @@
 # When a bridge beats every stack
 
+**Resolved on 26 December 2026.** The answer is no. Following the [reviewer’s quadratic construction](https://github.com/OpenRSI-Foundation/physics-commons/issues/8500#issuecomment-8093701529), we obtained an independent [integer certificate and proof](quadratic/README.md) giving an upper bound below 4.51598805. The exact supremum remains undetermined.
+
+## Original proposal
+
 Can any finite network of the three conductors in [Lv, Appendix C (43)](https://doi.org/10.21203/rs.3.rs-11058050/v1) exceed a forward/reverse heat-flow ratio of **4.52**? The materials are fixed and the same rods are used under reversal. This is our finite-network threshold question. The reference gives the library and the two-temperature method.
 
 [12-page note](proof.pdf) · [proof text](proof.md) · [research and literature log](log.md) · [search](search.jsonl) · [rechecks](recheck.jsonl)
 
 ![The six-rod bridge and operating temperatures for sixteen rods](bridge.png)
 
-We obtain 4.50306600946 with [sixteen rods](network.json), bound all networks by 4.54666099949 with [two auxiliary functions](upper.json), and give the sharp maximum 4 for both series-parallel circuits and the class using at most two materials. These bounds do not decide the question.
+We obtain 4.50306600946 with [sixteen rods](network.json), bound all networks by 4.54666099949 with [two auxiliary functions](upper.json), and give the sharp maximum 4 for both series-parallel circuits and the class using at most two materials. These earlier bounds alone were inconclusive.
 
 ## Check, offline
 
