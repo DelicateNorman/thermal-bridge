@@ -1,0 +1,7 @@
+bilayer, three pair bounds and series-parallel breakpoints: 4
+16 rods: 143066860276497990978059928494902/31770988916401966854419269808155 4.503066009463711
+rejected 6 network mutations
+forward 12019756/1762475 reverse 2676103/1762475 ratio 12019756/2676103 4.491514713746071
+integer matrix tests 381024 minimum scaled determinant 66782960604
+upper 9093294719/1999994000 4.546660999482999
+PASS: dropped rod, displaced node, exchanged fields and positive derivative rejected
